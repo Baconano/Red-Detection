@@ -1,6 +1,7 @@
 # OpenCV Red Detection (C++ & MinGW)
 
 A simple C++ starter project that opens the webcam and detects if Red is in the webcam picture, a green square will box around red.
+Once Red is detected, the terminal will display STOP otherwise will display go
 
 ## How to Build and Run
 
