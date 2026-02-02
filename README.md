@@ -3,6 +3,8 @@
 A simple C++ starter project that opens the webcam and detects if Red is in the webcam picture, a green square will box around red.
 Once Red is detected, the terminal will display STOP otherwise will display go
 
+
+![Example Image](redtestpic.png)
 ## How to Build and Run
 
 Follow these steps to compile your code and launch the application.
@@ -87,4 +89,4 @@ This file manages **IntelliSense**. It ensures that VS Code can find the OpenCV 
     "version": 4
 }
 ```
-![Example Image](redtestpic.png)
+
