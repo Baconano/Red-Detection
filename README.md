@@ -85,3 +85,5 @@ This file manages **IntelliSense**. It ensures that VS Code can find the OpenCV 
     ],
     "version": 4
 }
+```
+[Example Image](redtestpic.png)
